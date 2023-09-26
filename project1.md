@@ -1,6 +1,6 @@
 # 1. Heading1
 |Sl.no|Name|Division|
-|----|----|----|----|
+|----|----|----|
 |1|Pratidnya|B|
 |2|Karuna|B|
 
