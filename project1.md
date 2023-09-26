@@ -1,2 +1,3 @@
 # Project1
-B dividion
+B division
+## Engineering exploration
